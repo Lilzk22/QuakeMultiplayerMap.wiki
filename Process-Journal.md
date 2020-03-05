@@ -15,9 +15,4 @@ I looked over some classic multiplayer map layouts for references to what stood 
 
 
 3/2/2020
-What I want to try to avoid is overpopulating the level with paths such as advanced warfares' Greenband map.This map had players often looping the map multiple times to find the enemy.
-![](https://www.advancedwarfare.co.uk/wp-content/uploads/2014/11/Greenband.jpg)
-
-![](https://i.pinimg.com/originals/3d/9e/d1/3d9ed14727bf9d01ab9fb76bdb938466.jpg)
-
-![](https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Killhouse_Snapshot_Minimap.jpg)
+Started a rough layout of the map
