@@ -16,3 +16,6 @@ I looked over some classic multiplayer map layouts for references to what stood 
 
 3/2/2020
 Started a rough layout of the map
+![Screenshot (2)](https://user-images.githubusercontent.com/43016251/75991470-1f499500-5ebc-11ea-92fa-923429f003d0.png)
+
+![Screenshot (1)](https://user-images.githubusercontent.com/43016251/75991484-22dd1c00-5ebc-11ea-8c5c-6f83f958a7b4.png)
