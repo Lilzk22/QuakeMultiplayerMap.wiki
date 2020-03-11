@@ -23,5 +23,5 @@ Started a rough layout of the map based off my [2D top down map](https://github.
 # 3/8/2020
 Completed a rough layout of my map. Im starting to think about placement for weapons and items in the map.To avoid a blocky feel to the map I started to alter the pillars.
 
-#3/10/2020
+# 3/10/2020
 I uploaded my grey box layout explanation. Im starting to see a few places where players might camp,Ill have to find ways to avoid this.I have a few locations where I plan on placing guns/items for the players. 
