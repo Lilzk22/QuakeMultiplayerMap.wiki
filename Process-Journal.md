@@ -26,6 +26,14 @@ I completed a rough layout of my map. I'm starting to think about placement for 
 # 3/10/2020
 I uploaded my grey box layout explanation. I'm starting to see a few places where players might camp, I'll have to find ways to avoid this. I have a few locations where I plan on placing guns/items for the players. 
 
+[Quake Grey Box Showcase Video](https://youtu.be/7ZO7OFPyuq8)
+
 ![Screenshot (3)](https://user-images.githubusercontent.com/43016251/76469091-8df68900-63bb-11ea-84ef-4605926650d4.png)
-![Screenshot (5)](https://user-images.githubusercontent.com/43016251/76469096-90f17980-63bb-11ea-9243-cbccd7db53f8.png)
+Top view of the upper floor
+
 ![Screenshot (4)](https://user-images.githubusercontent.com/43016251/76469099-92bb3d00-63bb-11ea-951d-a4619a758132.png)
+Lower level water entrance
+
+![Screenshot (5)](https://user-images.githubusercontent.com/43016251/76469096-90f17980-63bb-11ea-9243-cbccd7db53f8.png)
+Lower floor scene
+
