@@ -37,3 +37,18 @@ Lower level water entrance
 ![Screenshot (5)](https://user-images.githubusercontent.com/43016251/76469096-90f17980-63bb-11ea-9243-cbccd7db53f8.png)
 Lower floor scene
 
+# 3/29/2020
+
+I started to place some of the drops scattered through the map. In addition to that, I began to finish the lower level of the map.
+![Screenshot (7)](https://user-images.githubusercontent.com/43016251/78508848-9c805800-774f-11ea-8fad-d4d2e87274b8.png)
+![Screenshot (6)](https://user-images.githubusercontent.com/43016251/78508850-9ee2b200-774f-11ea-84b6-5206862bfb64.png)
+
+#4/2/2020
+
+https://forms.gle/p21gTqYXcnp8HfwU7
+After reading some of the responses I realized 2 things. The item drops were randomly placed through the map and the lower area had to be populated. I will say there could've been placed some other health drops and ammo better. The lower area will be edited in a later iteration. I want to have the water area minimized as well not allowing the players to be able to camp in it.
+
+# 4/4/2020
+
+![Screenshot (9)](https://user-images.githubusercontent.com/43016251/78508845-95f1e080-774f-11ea-8d13-8c1ded9dc460.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/43016251/78508847-9ab69480-774f-11ea-8aa1-9fe3a654855e.png)
