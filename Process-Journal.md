@@ -52,3 +52,24 @@ After reading some of the responses I realized 2 things. The item drops were ran
 
 ![Screenshot (9)](https://user-images.githubusercontent.com/43016251/78508845-95f1e080-774f-11ea-8d13-8c1ded9dc460.png)
 ![Screenshot (8)](https://user-images.githubusercontent.com/43016251/78508847-9ab69480-774f-11ea-8aa1-9fe3a654855e.png)
+
+# 4/10/2020
+I quickly realized that the spawn points I originally had were too empty and pointless. I redid them to all be symmetrical. Each player now spawns in their own "sewer cage" but to differentiate the areas the spawn areas have no weapons so the players have to run to either side to received ammo, armor, or a weapon. This allows a bold soul to push for the middle of the map rather than being gunned down.
+![Screenshot (7)](https://user-images.githubusercontent.com/43016251/79488757-d79c4a00-7fdf-11ea-8b28-ea0b8c279b4b.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/43016251/79488760-d9660d80-7fdf-11ea-99a7-01189c45adc7.png)
+![Screenshot (9)](https://user-images.githubusercontent.com/43016251/79488764-db2fd100-7fdf-11ea-8911-78680f855842.png)
+
+After reading some responses, I knew I had to stop players form camping in the water sections. At first, I wanted to make tubes for the player to float through be I started to think of lighting issues I would have as well as how it would affect the upper level. I soon came to the conclusion, the only way to scare people off would be to put killer fish that home in and attack the players
+![Screenshot (10)](https://user-images.githubusercontent.com/43016251/79488769-dc60fe00-7fdf-11ea-8eb9-639e72de45f3.png)
+![Screenshot (12)](https://user-images.githubusercontent.com/43016251/79488777-e08d1b80-7fdf-11ea-8d5a-cb9eee5f92c2.png)
+![Screenshot (13)](https://user-images.githubusercontent.com/43016251/79488783-e256df00-7fdf-11ea-9faf-0b3658c5d06a.png)
+
+Here are some of the reviews I received. All around everyone seemed to be ok with both iterations of the map. I tried to meet a middle ground as far as the layout. I also tried to distribute the ammo and armor evenly through the map, trying not to clump drops together while still not just placing the  all around
+![Screenshot (19)](https://user-images.githubusercontent.com/43016251/79491479-2350f280-7fe4-11ea-8bfb-a45a36402136.png)
+![Screenshot (20)](https://user-images.githubusercontent.com/43016251/79491483-2350f280-7fe4-11ea-8755-c8d352cf977e.png)
+![Screenshot (21)](https://user-images.githubusercontent.com/43016251/79491484-23e98900-7fe4-11ea-909c-bbcf58265706.png)
+![Screenshot (25)](https://user-images.githubusercontent.com/43016251/79491485-23e98900-7fe4-11ea-962e-5252262c4688.png)
+![Screenshot (26)](https://user-images.githubusercontent.com/43016251/79491487-23e98900-7fe4-11ea-81ef-a250ccf059ff.png)
+![Screenshot (27)](https://user-images.githubusercontent.com/43016251/79491488-23e98900-7fe4-11ea-8ef4-b118653860be.png)
+![Screenshot (28)](https://user-images.githubusercontent.com/43016251/79491489-24821f80-7fe4-11ea-9c07-95e5650d7a70.png)
+![Screenshot (29)](https://user-images.githubusercontent.com/43016251/79491490-24821f80-7fe4-11ea-9973-3ea3922564b6.png)
